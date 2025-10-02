@@ -1,0 +1,61 @@
+body{
+    margin: 0;
+}
+.navbar-container{
+    display: flex;
+    background-color: white;
+    padding: 10px 100px;
+    justify-content: space-between;
+    align-items: center;
+}
+.nav-list ul{
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+.brand-logo img{
+    height: 50px;
+}
+.nav-list ul li a{
+    text-decoration: none;
+    color: black;
+    font-size: 10px;
+}
+.content {
+    display: flex;
+    margin: 0 100px;
+    gap: 50px;
+    align-items: center;
+}
+.content-image img{
+    height: 350px;
+}
+#more-info-btn {
+    display: inline-block;
+    background-color: #e60000;
+    color: white;
+    font-weight: 600;
+    padding: 8px 20px;
+    border-radius: 100px;
+    border: none;
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+#more-info-btn:hover {
+    background-color: #b30000;
+}
+.social-media ul{
+    position: fixed;
+    display: flex;
+    right: 11px;
+    background-color: #e60000;
+    align-items: center;
+    border-radius: 10px 0 0 10px;
+    padding: 10px;
+    gap: 10px;
+    list-style: none;
+    flex-direction: column;
+}
+.social-media ul a {
+    color: white;
+}
